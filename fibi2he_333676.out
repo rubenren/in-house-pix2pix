@@ -1,0 +1,70 @@
+----------------- Options ---------------
+             aspect_ratio: 1.0                           
+               batch_size: 1                             
+          checkpoints_dir: ./checkpoints                 
+                crop_size: 1024                          	[default: 256]
+                 dataroot: /scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs	[default: None]
+             dataset_mode: single                        
+                direction: AtoB                          
+          display_winsize: 256                           
+                    epoch: latest                        
+                     eval: False                         
+                init_gain: 0.02                          
+                init_type: normal                        
+                 input_nc: 3                             
+                  isTrain: False                         	[default: None]
+                load_iter: 0                             	[default: 0]
+                load_size: 1024                          	[default: 256]
+         max_dataset_size: inf                           
+                    model: test                          
+             model_suffix: _A                            	[default: ]
+               n_layers_D: 3                             
+                     name: fibi_to_he_1024               	[default: experiment_name]
+                      ndf: 64                            
+                     netD: basic                         
+                     netG: resnet_9blocks                
+                      ngf: 64                            
+               no_dropout: True                          	[default: False]
+                  no_flip: False                         
+                     norm: instance                      
+                 num_test: 100                           	[default: 50]
+              num_threads: 4                             
+                output_nc: 3                             
+                    phase: test                          
+               preprocess: resize_and_crop               
+              results_dir: /scratch/rcrente              	[default: ./results/]
+           serial_batches: False                         
+                   suffix:                               
+                use_wandb: False                         
+                  verbose: False                         
+       wandb_project_name: CycleGAN-and-pix2pix          
+----------------- End -------------------
+dataset [SingleDataset] was created
+model [TestModel] was created
+Initialized with device cuda:0
+initialize network with normal
+loading the model from checkpoints/fibi_to_he_1024/latest_net_G_A.pth
+---------- Networks initialized -------------
+[Network G_A] Total number of parameters : 11.378 M
+-----------------------------------------------
+creating web directory /scratch/rcrente/fibi_to_he_1024/test_latest
+processing (0000)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x12288_y6656.png']
+processing (0005)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x13312_y10752.png']
+processing (0010)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x13312_y5632.png']
+processing (0015)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x13312_y9216.png']
+processing (0020)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x13824_y4608.png']
+processing (0025)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x13824_y8704.png']
+processing (0030)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x14336_y3072.png']
+processing (0035)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x14336_y5632.png']
+processing (0040)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x14336_y9728.png']
+processing (0045)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x14848_y8704.png']
+processing (0050)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x15360_y8704.png']
+processing (0055)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x15872_y8704.png']
+processing (0060)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x16384_y7680.png']
+processing (0065)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x16896_y3072.png']
+processing (0070)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x17408_y8704.png']
+processing (0075)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x18432_y3072.png']
+processing (0080)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x18944_y2048.png']
+processing (0085)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x19968_y1024.png']
+processing (0090)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x21504_y3072.png']
+processing (0095)-th image... ['/scratch/rcrente/pytorch-CycleGAN-and-pix2pix/imgs/testB/577-2883_1.1 - 2024-03-27 14.03.57_L2_x22016_y2048.png']
